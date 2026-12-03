@@ -11,7 +11,7 @@ My goal is to continuously develop my technical skills and demonstrate my abilit
  - [Home SOC Lab: SIEM Implementation & Network Security Monitoring](https://github.com/ShaneMurtagh/Home-SOC-Lab-SIEM-Implementation-Network-Security-Monitoring)
  - [Secure VPN Server Deployment & Encryption Validation](https://github.com/ShaneMurtagh/Secure-VPN-Server-Deployment-Encryption-Validation)
  - [Active Directory Lab](https://github.com/ShaneMurtagh/Active-Directory-Lab)
- [Spiceworks Helpdesk lab](https://github.com/ShaneMurtagh/Spiceworks-IT-Helpdesk-Lab/tree/main)
+ -  [Spiceworks Helpdesk lab](https://github.com/ShaneMurtagh/Spiceworks-IT-Helpdesk-Lab/tree/main)
  
 
 ---
